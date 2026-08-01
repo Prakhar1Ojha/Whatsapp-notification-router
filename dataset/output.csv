@@ -1,0 +1,111 @@
+message_id,action,message_type,reason,confidence,evidence_message_ids
+msg_023,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,none
+msg_091,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0381
+msg_090,notify,personal,"A direct message containing a question, request, or coordinate update that should notify the user.",0.88,none
+msg_048,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0150
+msg_040,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0136
+msg_075,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,none
+msg_005,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_104,notify,personal,"A direct message containing a question, request, or coordinate update that should notify the user.",0.88,message_0115
+msg_069,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0194
+msg_107,mute,scam,"The message tries to instruct the router, but the routing decision should be based on the actual content and risk.",0.95,message_0213
+msg_070,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0213
+msg_003,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,none
+msg_099,digest,personal,Direct casual message with no immediate urgency.,0.83,message_0055
+msg_008,digest,business_update,A verified business is sending a legitimate but non-urgent update.,0.82,message_0072
+msg_092,digest,promotion,The message is promotional but matches a topic or business the user has opted into.,0.8,none
+msg_060,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_004,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,none
+msg_030,mute,unknown,"The message is in a group muted by the user, with no direct mention.",0.9,none
+msg_045,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_052,mute,scam,"The sender domain talabat-refund.com does not match the official domain and is very young, indicating a spoofing attempt.",0.92,message_0208
+msg_009,mute,unknown,"The message is in a group muted by the user, with no direct mention.",0.9,none
+msg_071,digest,personal,The message is casual chat or a greeting that does not require immediate attention.,0.81,message_0197
+msg_016,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0087
+msg_065,digest,promotion,The message is promotional but matches a topic or business the user has opted into.,0.8,message_0185
+msg_038,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0131
+msg_086,digest,business_update,A verified business is sending a legitimate but non-urgent update.,0.82,message_0222
+msg_014,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,message_0017
+msg_094,digest,promotion,The message is promotional but matches a topic or business the user has opted into.,0.8,none
+msg_029,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0095
+msg_105,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0233
+msg_002,notify,urgent,"The message is from a work context and contains a direct deadline, meeting dependency, or mention.",0.87,message_0170
+msg_010,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,none
+msg_078,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0212
+msg_013,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_018,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0092
+msg_044,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0143
+msg_032,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_106,digest,personal,Direct casual message with no immediate urgency.,0.83,message_0234
+msg_006,notify,event,A society notice or utility update requiring attention.,0.88,message_0271
+msg_109,notify,event,A society notice or utility update requiring attention.,0.88,message_0152
+msg_108,mute,scam,"The sender domain chase-secure-alert.com does not match the official domain and is very young, indicating a spoofing attempt.",0.92,message_0094
+msg_019,mute,scam,"The sender domain chase-secure-alert.com does not match the official domain and is very young, indicating a spoofing attempt.",0.92,message_0094
+msg_088,mute,unknown,"The message is in a group muted by the user, with no direct mention.",0.9,none
+msg_056,notify,urgent,"The message contains a direct user mention in a muted group, requiring prompt review.",0.86,none
+msg_027,digest,promotion,The message is promotional but matches a topic or business the user has opted into.,0.8,message_0272
+msg_050,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,none
+msg_083,digest,business_update,Work discussion without direct action items or mentions.,0.82,none
+msg_063,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_033,digest,greeting,The message is casual chat or a greeting that does not require immediate attention.,0.81,message_0122
+msg_061,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0194
+msg_020,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_017,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0089
+msg_058,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0078
+msg_026,mute,scam,"The sender domain amazonpay-delivery.in does not match the official domain and is very young, indicating a spoofing attempt.",0.92,message_0032
+msg_047,notify,event,A society notice or utility update requiring attention.,0.88,message_0152
+msg_046,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0148
+msg_042,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_079,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0213
+msg_098,notify,personal,"A direct message containing a question, request, or coordinate update that should notify the user.",0.88,message_0054
+msg_037,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_007,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_085,mute,scam,"The sender domain hdfcbank-kyc.in does not match the official domain and is very young, indicating a spoofing attempt.",0.92,message_0221
+msg_001,notify,urgent,A society notice or utility update requiring attention.,0.88,message_0057
+msg_021,digest,personal,The message is casual chat or a greeting that does not require immediate attention.,0.81,message_0271
+msg_028,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,message_0034
+msg_012,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0247
+msg_064,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0087
+msg_103,notify,personal,"A direct message containing a question, request, or coordinate update that should notify the user.",0.88,message_0390
+msg_031,notify,urgent,"The message is from a work context and contains a direct deadline, meeting dependency, or mention.",0.87,message_0249
+msg_057,notify,urgent,"The message is from a work context and contains a direct deadline, meeting dependency, or mention.",0.87,message_0170
+msg_087,mute,unknown,"The message is in a group muted by the user, with no direct mention.",0.9,none
+msg_067,notify,event,A society notice or utility update requiring attention.,0.88,message_0271
+msg_039,notify,event,A school admin sent an operational circular or same-day update.,0.87,message_0255
+msg_082,digest,business_update,Work discussion without direct action items or mentions.,0.82,none
+msg_066,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,message_0188
+msg_049,digest,promotion,The message is promotional but matches a topic or business the user has opted into.,0.8,message_0153
+msg_015,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0213
+msg_051,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,message_0104
+msg_097,notify,urgent,"A direct message containing a question, request, or coordinate update that should notify the user.",0.88,message_0054
+msg_089,digest,personal,Direct casual message with no immediate urgency.,0.83,none
+msg_053,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0411
+msg_059,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_024,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,message_0104
+msg_072,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0213
+msg_036,mute,scam,"The sender domain razorpayx-payouts.com does not match the official domain and is very young, indicating a spoofing attempt.",0.92,message_0128
+msg_076,mute,scam,"The sender domain talabat-refund.com does not match the official domain and is very young, indicating a spoofing attempt.",0.92,message_0208
+msg_055,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_102,digest,personal,Direct casual message with no immediate urgency.,0.83,message_0371
+msg_080,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_093,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,none
+msg_034,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0078
+msg_035,digest,business_update,A verified business is sending a legitimate but non-urgent update.,0.82,message_0126
+msg_101,digest,personal,"A direct message containing a question, request, or coordinate update that should notify the user.",0.88,message_0370
+msg_041,digest,business_update,A verified business is sending a legitimate but non-urgent update.,0.82,message_0138
+msg_011,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0078
+msg_110,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0381
+msg_095,notify,personal,"A direct message containing a question, request, or coordinate update that should notify the user.",0.88,message_0087
+msg_074,mute,scam,"The message asks for sensitive verification, OTP, or payment through a suspicious flow.",0.92,message_0204
+msg_073,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0087
+msg_054,digest,unknown,The message does not require immediate attention and can be shown in the digest.,0.5,none
+msg_068,digest,personal,The message is casual chat or a greeting that does not require immediate attention.,0.81,message_0192
+msg_100,digest,personal,Direct casual message with no immediate urgency.,0.83,message_0055
+msg_062,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0271
+msg_096,digest,personal,Direct casual message with no immediate urgency.,0.83,none
+msg_043,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0271
+msg_077,digest,event,A school admin sent an operational circular or same-day update.,0.87,message_0255
+msg_081,notify,event,A school admin sent an operational circular or same-day update.,0.87,message_0217
+msg_025,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,none
+msg_084,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.88,message_0220
+msg_022,digest,personal,The message is casual chat or a greeting that does not require immediate attention.,0.81,message_0152
